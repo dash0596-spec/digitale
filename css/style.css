@@ -1,0 +1,136 @@
+/* ===========================================================
+   Teranga Digital — style.css
+   Palette : bleu nuit / or / vert émeraude / crème
+   =========================================================== */
+
+:root {
+  --td-navy: #1B2430;
+  --td-navy-light: #2A3646;
+  --td-gold: #E8A33D;
+  --td-gold-dark: #C9862A;
+  --td-teal: #2F6F5E;
+  --td-cream: #F7F5F1;
+  --td-ink: #24292E;
+
+  --td-font-display: 'Fraunces', serif;
+  --td-font-body: 'Inter', sans-serif;
+}
+
+body {
+  font-family: var(--td-font-body);
+  color: var(--td-ink);
+  background-color: var(--td-cream);
+}
+
+h1, h2, h3, h4, .fw-display {
+  font-family: var(--td-font-display);
+}
+
+/* ---------- Navbar ---------- */
+.navbar-td {
+  background-color: var(--td-navy);
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  transition: background-color 0.3s ease;
+}
+
+.navbar-td .navbar-brand {
+  font-family: var(--td-font-display);
+  font-weight: 600;
+  color: var(--td-cream) !important;
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
+}
+
+.navbar-td .navbar-brand span {
+  color: var(--td-gold);
+}
+
+.navbar-td .nav-link {
+  color: rgba(247, 245, 241, 0.85) !important;
+  font-weight: 500;
+  margin-left: 0.5rem;
+  position: relative;
+}
+
+.navbar-td .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background-color: var(--td-gold);
+  transition: width 0.25s ease;
+}
+
+.navbar-td .nav-link:hover::after,
+.navbar-td .nav-link.active::after {
+  width: 100%;
+}
+
+.navbar-td .nav-link:hover,
+.navbar-td .nav-link.active {
+  color: var(--td-gold) !important;
+}
+
+.navbar-td .navbar-toggler {
+  border: none;
+  padding: 0.25rem 0.5rem;
+}
+
+.navbar-td .navbar-toggler:focus {
+  box-shadow: 0 0 0 2px var(--td-gold);
+}
+
+/* Petit décalage pour compenser la navbar fixe */
+main {
+  padding-top: 72px;
+}
+
+/* ---------- Boutons ---------- */
+.btn-td-gold {
+  background-color: var(--td-gold);
+  border-color: var(--td-gold);
+  color: var(--td-navy);
+  font-weight: 600;
+  border-radius: 0.4rem;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-td-gold:hover {
+  background-color: var(--td-gold-dark);
+  border-color: var(--td-gold-dark);
+  color: var(--td-navy);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(232, 163, 61, 0.35);
+}
+
+.btn-td-outline {
+  border: 2px solid var(--td-cream);
+  color: var(--td-cream);
+  font-weight: 600;
+  border-radius: 0.4rem;
+  transition: all 0.2s ease;
+}
+
+.btn-td-outline:hover {
+  background-color: var(--td-cream);
+  color: var(--td-navy);
+  transform: translateY(-2px);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: var(--td-navy);
+  color: rgba(247, 245, 241, 0.75);
+}
+
+footer a {
+  color: rgba(247, 245, 241, 0.75);
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: var(--td-gold);
+}
